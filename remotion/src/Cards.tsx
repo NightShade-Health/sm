@@ -259,4 +259,63 @@ export const CARDS: Record<string, CardSpec> = {
       {color: '#A3302E', label: 'Sumac', detail: 'tangy red'},
     ],
   },
+  'check-first': {
+    overline: 'Be honest', headline: 'You pick up a product. What do you check first?', size: 88,
+    items: [{title: 'Ingredients', chip: 'Comment 1', tone: 'keep'}, {title: 'Calories', chip: 'Comment 2', tone: 'keep'}, {title: 'Expiry date', chip: 'Comment 3', tone: 'keep'}],
+  },
+  ashwagandha: {
+    photo: 'ashwagandha.jpg', overline: 'Did you know?', headline: 'Ashwagandha is a nightshade too.', size: 92,
+    sub: 'Withania somnifera, in the family Solanaceae.',
+    groups: [{chip: 'Nightshade', tone: NS, items: ['Ashwagandha']}],
+  },
+  'cupboard-challenge': {
+    photo: 'snack-bags.jpg', overline: 'Cupboard challenge', headline: 'Pick 5 snacks. Read the labels.', size: 92,
+    groups: [{chip: 'Look for', tone: 'no', items: ['Potato', 'Paprika', 'Tomato', '"Spices"']}],
+    note: {strong: 'How many of the 5?', soft: 'Share your score.'},
+  },
+  'movie-night': {
+    photo: 'movie-night.jpg', overline: 'Movie night', headline: 'Movie night, nightshade-free.', size: 92,
+    groups: [{chip: 'Keep', tone: 'keep', items: ['Popcorn', 'Roasted chickpeas', 'Mixed nuts', 'Plain crackers']}],
+    note: {strong: 'Crackers? Check the label.', soft: 'Popcorn with butter and salt.'},
+  },
+  'potato-tomato-flowers': {
+    split: [{photo: 'potato-flower.jpg', label: 'Potato flower', chip: 'Solanum', tone: 'yes'}, {photo: 'tomato-flower-tall.jpg', label: 'Tomato flower', chip: 'Solanum', tone: 'yes'}],
+    overline: 'Same genus', headline: 'Spot the family resemblance.', size: 88,
+  },
+  'stock-cubes-1': {photo: 'stock-cubes.jpg', overline: 'Read the label', headline: 'Stock cubes and soup packets.', sub: 'One cube can change a whole pot.', slide: [1, 3]},
+  'stock-cubes-2': {photo: 'stock-cubes.jpg', shade: 0.6, overline: 'All nightshades', headline: 'Look for these', size: 88, items: [{title: 'Tomato powder', chip: 'Nightshade'}, {title: 'Potato starch', chip: 'Nightshade'}, {title: 'Paprika', chip: 'Nightshade'}], slide: [2, 3]},
+  'stock-cubes-3': {photo: 'stock-cubes.jpg', shade: 0.6, overline: 'Check what is inside', headline: 'And these', size: 88, sub: 'They can include paprika or tomato.', items: [{title: '"Spices"', chip: 'Check', tone: 'no'}, {title: '"Vegetable powder"', chip: 'Check', tone: 'no'}], slide: [3, 3]},
+  'lentil-soup': {
+    photo: 'lentil-soup.jpg', overline: 'Egyptian kitchen swap', headline: "Shorbet 'ads, nightshade-free.", size: 92,
+    groups: [{chip: 'Keep', tone: 'keep', items: ['Red lentils', 'Onion', 'Carrot', 'Garlic', 'Cumin', 'Lemon']}],
+    note: {strong: 'Skip the tomato and potato.', soft: 'Serve with toasted baladi bread.'},
+  },
+  'soup-ranking': {
+    photo: 'soup-trio.jpg', overline: 'Winter soup ranking', headline: 'Rank them 1–2–3.', size: 104,
+    groups: [{chip: 'Your pick', tone: 'keep', items: ['Lentil', 'Molokhia', 'Chicken']}],
+    note: {strong: 'Comment your ranking.'},
+  },
+  'tobacco-petunia': {
+    photo: 'tobacco-petunia.jpg', overline: 'Did you know?', headline: 'Tobacco and petunias are nightshades too.', size: 88,
+    sub: 'The family reaches far beyond the kitchen.',
+    groups: [{chip: 'Solanaceae', tone: NS, items: ['Tobacco', 'Petunia']}],
+  },
+  'holiday-treats': {
+    photo: 'holiday-treats.jpg', overline: 'Holiday treats check', headline: 'Sweets are usually fine. Check the savoury.', size: 80,
+    groups: [{chip: 'Usually nightshade-free', tone: 'keep', items: ['Chocolate', 'Cake', 'Cookies']}, {chip: 'Check', tone: 'no', items: ['Gluten-free bakes', 'Savoury snacks']}],
+  },
+  'holiday-roast': {
+    photo: 'roast-tray.jpg', overline: 'Holiday roast swap', headline: 'A holiday roast without nightshades.', size: 84,
+    groups: [{chip: 'Roast', tone: 'keep', items: ['Sweet potato', 'Carrot', 'Pumpkin', 'Onion']}, {chip: 'Rub', tone: 'keep', items: ['Garlic', 'Rosemary', 'Thyme', 'Black pepper']}],
+    note: {strong: 'Skip the potatoes and paprika.'},
+  },
+  'nye-dips': {
+    photo: 'mezze.jpg', overline: "New Year's Eve dips", headline: 'Dips, minus the paprika.', size: 96,
+    groups: [{chip: 'Keep', tone: 'keep', items: ['Tahini', 'Hummus', 'Labneh with mint', 'Garlic toum']}],
+    note: {strong: 'Ask for the hummus plain.', soft: 'Top it with cumin and olive oil.'},
+  },
+  'kitchen-goal-2027': {
+    overline: 'Hello 2027', headline: 'One kitchen goal for 2027?', size: 104,
+    sub: "Tell us yours, and we'll share ideas.",
+  },
 };
